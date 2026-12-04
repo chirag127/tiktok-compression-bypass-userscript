@@ -1,3 +1,5 @@
+> Maintained in [chirag127/tiktok-compression-bypass-userscript](https://github.com/chirag127/tiktok-compression-bypass-userscript). [Install](https://raw.githubusercontent.com/chirag127/tiktok-compression-bypass-userscript/main/tiktok-compression-bypass.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # TikTok Compression Bypass
 
 Swaps the re-encoded stream for the highest-bitrate source TikTok already shipped to the page.
@@ -7,7 +9,7 @@ Swaps the re-encoded stream for the highest-bitrate source TikTok already shippe
 Follow the [install guide](https://github.com/chirag127/userscript-install-guide), then install:
 
 ```
-https://github.com/chirag127/tiktok-compression-bypass-userscript/raw/main/tiktok-compression-bypass-userscript.user.js
+https://raw.githubusercontent.com/chirag127/tiktok-compression-bypass-userscript/main/tiktok-compression-bypass.user.js
 ```
 
 ## Usage
