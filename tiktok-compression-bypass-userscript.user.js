@@ -8,9 +8,9 @@
 // @match        https://www.tiktok.com/*
 // @icon         https://www.tiktok.com/favicon.ico
 // @homepageURL  https://github.com/chirag127/tiktok-compression-bypass-userscript
-// @supportURL   https://github.com/chirag127/tiktok-compression-bypass-userscript/issues
-// @downloadURL  https://github.com/chirag127/tiktok-compression-bypass-userscript/raw/main/tiktok-compression-bypass-userscript.user.js
-// @updateURL    https://github.com/chirag127/tiktok-compression-bypass-userscript/raw/main/tiktok-compression-bypass-userscript.user.js
+// @supportURL  https://github.com/chirag127/tiktok-compression-bypass-userscript/issues
+// @downloadURL  https://raw.githubusercontent.com/chirag127/tiktok-compression-bypass-userscript/main/tiktok-compression-bypass.user.js
+// @updateURL  https://raw.githubusercontent.com/chirag127/tiktok-compression-bypass-userscript/main/tiktok-compression-bypass.user.js
 // @grant        none
 // @noframes
 // @run-at       document-start
