@@ -2,7 +2,7 @@
 
 # TikTok Compression Bypass
 
-Swaps the re-encoded stream for the highest-bitrate source TikTok already shipped to the page.
+Lists the `/aweme/v1/play/` stream variants TikTok already requested on the page and lets you play one of them in place of the default stream. The list shows each variant's `ratio` param and the end of its `file_id`; it does not rank by bitrate, so you pick the source yourself.
 
 ## Install
 
@@ -20,7 +20,11 @@ Open a video, press the HQ chip (Alt+Q), pick a source from the list. Nothing is
 
 - Only offers encodes the page already received
 - Switching restarts the buffer
-- Live streams usually expose one source
+- The variant list is never cleared: sources from every video watched in the session pile up in one list
+- The overlay stays over the player after the feed or route moves to another video, and keeps playing the old stream; press Restore
+- TikTok's own `<video>` is only hidden (`visibility:hidden`), not paused, so it likely keeps playing underneath, with sound if unmuted [LIKELY]
+- Only `/aweme/v1/play/` requests are captured; LIVE pages use other stream endpoints and probably show no sources [GUESS]
+- Alt+Q is skipped only in input and textarea fields, not in contenteditable fields such as the comment box
 
 ## Risk
 
@@ -48,5 +52,6 @@ This checks syntax only. Live behavior needs a manual check on a TikTok video pa
 
 - `tiktok-compression-bypass.user.js` - the userscript (the product).
 - `tiktok-compression-bypass-userscript.user.js` - byte-identical copy of the same script.
+- `LICENSE` - MIT license.
 - `AGENTS.md` - agent rules.
 - `okf/` - knowledge bundle.
